@@ -1,0 +1,15 @@
+# Large finished EPUB binaries are distributed via GitHub Releases, not tracked in Git
+releases/
+*.epub
+*.mobi
+*.azw3
+*.kfx
+
+# Raw high-res source scans, fonts, and build intermediates
+build/
+sources/
+fonts/
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
