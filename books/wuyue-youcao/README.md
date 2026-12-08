@@ -12,12 +12,22 @@
 
 ---
 
+## ✨ 真实墨水屏三联精排预览
+
+正文内嵌思源宋体，标题与图注内嵌霞鹜文楷；注释上标紧随专名支持 Kindle 原生弹窗；随文精配清康熙原刊木刻舆图与 1868–1938 早期实拍黑白旧影：
+
+<p align="center">
+  <img src="../../assets/previews/wuyue_typesetting_preview.jpg" alt="五岳游草真实墨水屏三联精排预览" width="96%"/>
+</p>
+
+---
+
 ## 📥 下载成品电子书
 
-请前往本仓库的 **[GitHub Releases](../../../releases)** 下载两册完整成品（上下册具备独立 UUID，可同时导入 Kindle 书库并列收藏）：
+请前往 **[Release v1.0.0](https://github.com/manuones/awesome-classical-books/releases/tag/v1.0.0)** 下载两册完整成品（上下册具备独立 UUID，可同时导入 Kindle 书库并列收藏）：
 
-- `五岳游草（上册）.epub` — 56.64 MB（导读 + 自序 + 卷一至卷四，共 18 篇，59,069 字，402 条注释，182 幅图版）
-- `五岳游草（下册）.epub` — 50.69 MB（卷五至卷七 + 卷十一至十二，共 16 篇，52,412 字，382 条注释，189 幅图版）
+- **[五岳游草（上册）.epub](https://github.com/manuones/awesome-classical-books/releases/download/v1.0.0/wuyue-youcao-vol1.epub)** — 56.64 MB（导读 + 自序 + 卷一至卷四，共 18 篇，59,069 字，402 条注释，182 幅图版）
+- **[五岳游草（下册）.epub](https://github.com/manuones/awesome-classical-books/releases/download/v1.0.0/wuyue-youcao-vol2.epub)** — 50.69 MB（卷五至卷七 + 卷十一至十二，共 16 篇，52,412 字，382 条注释，189 幅图版）
 
 ---
 

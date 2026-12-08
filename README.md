@@ -32,7 +32,7 @@
 
 | 书名 | 原著作者 | 分册 | 字数 | 弹窗注释 | 历史图版 | 详情与下载 |
 |---|---|---|---:|---:|---:|---|
-| **《五岳游草》** | 〔明〕王士性 | 上、下两册（全九卷三十四篇） | 111,481 字 | 784 条 | **371 幅**（康熙原刊舆图 28 幅 + 1868–1938 实拍旧影与明清古画碑拓 343 幅） | [书目详情](./books/wuyue-youcao/README.md) · [前往 Releases 下载](../../releases) |
+| **《五岳游草》** | 〔明〕王士性 | 上、下两册（全九卷三十四篇） | 111,481 字 | 784 条 | **371 幅**（康熙原刊舆图 28 幅 + 1868–1938 实拍旧影与明清古画碑拓 343 幅） | [书目详情](./books/wuyue-youcao/README.md) · [下载 v1.0.0](https://github.com/manuones/awesome-classical-books/releases/tag/v1.0.0) |
 
 <p align="center">
   <img src="./assets/previews/wuyue_covers_showcase.jpg" alt="五岳游草上下册复古手绘水粉封面" width="92%"/>
